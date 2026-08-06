@@ -40,6 +40,7 @@ Inclui ajustes e extensões recomendadas para uma experiência produtiva com **J
 - 🛠️ **Spring Boot Tools** — Ferramentas adicionais para Spring Boot e Spring Initializr.  
 - 🚀 **Spring Initializr Java Support** — Criação rápida de novos projetos Spring Boot.  
 - 🧪 **Test Runner for Java** — Execução e gerenciamento de testes JUnit/TestNG.
+- 🔗  **REST Client** - Teste e execução de requisições HTTP diretamente no VS Code.
 
 ---
 
